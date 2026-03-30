@@ -13,7 +13,7 @@ import random
 # Create your views here.
 
 def home(request):
-    return HttpResponse("start new project")
+    return render(request,'revenue.html')
 
 
 def signup(request):

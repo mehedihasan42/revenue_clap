@@ -6,6 +6,28 @@
     <title>Revenue</title>
 </head>
 <body>
-    
+    <table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Song Name</th>
+            <th>Revenue</th>
+            <th>Artist</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for song in songs %}
+        <tr>
+            <td>{{ song.name }}</td>
+            <td>${{ song.revenue }}</td>
+            <td>{{ song.artist }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="3">No songs found.</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
 </body>
 </html>
